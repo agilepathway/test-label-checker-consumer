@@ -17,10 +17,5 @@ jobs:
     steps:
       - uses: agilepathway/label-checker@master
         with:
-          labels: >
-            [
-              "major",
-              "minor",
-              "patch"
-            ]
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+          one_of: major,minor,patch
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
